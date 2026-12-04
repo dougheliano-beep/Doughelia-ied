@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Doughelia IED — Inteligencia Estructural Duqueana</title>
+<title>Duqueana Core/Doughelia-ied — Asistente Científico</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -203,8 +204,8 @@
 <body>
 
 <header>
-  <h1>🧬 Doughelia IED</h1>
-  <p>Inteligencia Estructural Duqueana · Instituto Doughel</p>
+  <h1>🧬 Duqueana Core</h1>
+  <p>Asistente Científico · Instituto Doughel</p>
   <p class="orcid">Prof. Douglas Helvesio Urbina Duque · ORCID 0009-0005-1230-7549 · UNEG, Venezuela</p>
 </header>
 
@@ -212,7 +213,6 @@
   <nav>
     <button class="activo" onclick="mostrarSeccion('inicio')">🏠 Inicio</button>
     <button onclick="mostrarSeccion('conversador')">💬 Conversador</button>
-    <button onclick="mostrarSeccion('solvers')">🧩 Solvers</button>
     <button onclick="mostrarSeccion('papers')">📄 Papers</button>
     <button onclick="mostrarSeccion('hitos')">🏆 Hitos</button>
     <button onclick="mostrarSeccion('repos')">📦 Repositorios</button>
@@ -221,22 +221,19 @@
   <!-- INICIO -->
   <div id="inicio" class="seccion activa">
     <div class="card">
-      <h3>¿Qué es Doughelia IED?</h3>
-      <p class="desc">Doughelia IED (Inteligencia Estructural Duqueana) es la primera arquitectura de IA agéntica de diseño propio registrada desde Venezuela. Su validación es por ejecución reproducible y huella SHA-256, no por afirmación.</p>
-      <p class="desc" style="margin-top:12px;">El núcleo es el <strong>MREI</strong> (Método de Resolución Exacta Iterativo), un motor determinista de caja negra auditable. Los resultados se validan por su comportamiento, no por revelar la lógica interna.</p>
-      <span class="tag">DOI 10.5281/zenodo.23682021</span>
-      <span class="tag">MIT · CC BY 4.0</span>
+      <h3>¿Qué es Duqueana Core?</h3>
+      <p class="desc">Duqueana Core es el ecosistema científico que sostiene a Doughelia IED. Incluye bioestructura (Tríada de Oro, Alzheimer, ΦX174), computación post-clásica (MREI, DouSan, Sinapsis, Gestión de Memoria), demostraciones matemáticas, y química computacional.</p>
+      <span class="tag">Open-Core</span>
+      <span class="tag">CC BY-NC-ND 4.0</span>
     </div>
 
     <div class="card">
       <h3>Pilares del ecosistema</h3>
-      <p class="desc">• <strong>CGFD:</strong> Campo Geométrico Fractal Dougheliano</p>
-      <p class="desc">• <strong>MREI:</strong> Motor de Resolución Exacta Iterativo</p>
-      <p class="desc">• <strong>DouSan:</strong> Unidad Atómica IED de Datos (~128 bytes)</p>
-      <p class="desc">• <strong>Génesis:</strong> Célula virtual determinista (p53)</p>
-      <p class="desc">• <strong>Índice C:</strong> Métrica de Equilibrio Estructural</p>
-      <p class="desc">• <strong>GBS/MREI:</strong> Hafniano para N=70</p>
-      <p class="desc">• <strong>Escalabilidad Polinomial:</strong> 5 dominios</p>
+      <p class="desc">• <strong>MREI:</strong> Motor de resolución exacta iterativa (caja negra)</p>
+      <p class="desc">• <strong>DouSan:</strong> Unidad atómica de datos (~128 bytes)</p>
+      <p class="desc">• <strong>Sinapsis Computacional:</strong> Aprendizaje sin crecimiento</p>
+      <p class="desc">• <strong>Gestión de Memoria IED:</strong> Streaming para hardware limitado</p>
+      <p class="desc">• <strong>Coherencia Estructural:</strong> Principio unificador</p>
     </div>
   </div>
 
@@ -244,54 +241,27 @@
   <div id="conversador" class="seccion">
     <div class="chat-container">
       <div class="chat-header">
-        <h2>💬 Conversador Doughelia</h2>
+        <h2>💬 Conversador Duqueana Core</h2>
         <p>Búsqueda estructural determinista · Corpus público · Sin alucinaciones</p>
       </div>
       <div class="chat-mensajes" id="chatMensajes">
         <div class="mensaje bot">
-          Hola, soy Doughelia. Puedo responder sobre el ecosistema Doughelia IED: DOIs, papers, solvers, hitos, repositorios. ¿Qué quieres saber?
+          Hola, soy el asistente de Duqueana Core. Puedo responder sobre el ecosistema: papers, DOIs, hitos, repositorios, Tríada de Oro, Sinapsis, Gestión de Memoria, Química Computacional, Demostraciones Matemáticas. ¿Qué quieres saber?
         </div>
       </div>
       <div class="chat-sugerencias">
         <button onclick="preguntarSugerencia('¿Qué es el MREI?')">¿Qué es el MREI?</button>
         <button onclick="preguntarSugerencia('¿Cuáles son los papers publicados?')">Papers publicados</button>
-        <button onclick="preguntarSugerencia('¿Qué solvers hay?')">Solvers</button>
-        <button onclick="preguntarSugerencia('¿Qué es DouSan?')">¿Qué es DouSan?</button>
-        <button onclick="preguntarSugerencia('¿Qué es el Índice C?')">Índice C</button>
-        <button onclick="preguntarSugerencia('¿Qué es el GBS?')">GBS</button>
+        <button onclick="preguntarSugerencia('¿Qué es la Tríada de Oro?')">Tríada de Oro</button>
+        <button onclick="preguntarSugerencia('¿Qué es la Sinapsis Computacional?')">Sinapsis</button>
+        <button onclick="preguntarSugerencia('¿Qué es la Gestión de Memoria IED?')">Gestión de Memoria</button>
+        <button onclick="preguntarSugerencia('¿Qué es el MREI Demostrador?')">Demostraciones</button>
+        <button onclick="preguntarSugerencia('¿Quién es Douglas Urbina?')">¿Quién es el autor?</button>
       </div>
       <div class="chat-input">
         <input type="text" id="chatInput" placeholder="Escribe tu pregunta..." onkeypress="if(event.key==='Enter') enviarMensaje()">
         <button onclick="enviarMensaje()">Enviar</button>
       </div>
-    </div>
-  </div>
-
-  <!-- SOLVERS -->
-  <div id="solvers" class="seccion">
-    <div class="card">
-      <h3>N-Damas</h3>
-      <p class="desc">Colocar N reinas en un tablero N×N sin que se ataquen. Resueltas 8, 9 y 10 Damas con SAG 1.0000.</p>
-      <p class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.23828713" target="_blank">10.5281/zenodo.23828713</a></p>
-      <p class="desc">Código: <a href="https://github.com/dougheliano-beep/doughelia-core/blob/main/doughelia_nqueens.py" target="_blank" style="color:#67e8f9;">doughelia_nqueens.py</a></p>
-    </div>
-    <div class="card">
-      <h3>Tripla abc</h3>
-      <p class="desc">Validación estructural de triplas coprimas (a + b = c). Tripla abc extrema identificada (q > 1).</p>
-      <p class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.23838919" target="_blank">10.5281/zenodo.23838919</a></p>
-      <p class="desc">Código: <a href="https://github.com/dougheliano-beep/doughelia-core/blob/main/doughelia_abc.py" target="_blank" style="color:#67e8f9;">doughelia_abc.py</a></p>
-    </div>
-    <div class="card">
-      <h3>TSP (Problema del Viajero)</h3>
-      <p class="desc">Ruta óptima de visita a N ciudades (fuerza bruta exacta para N ≤ 5).</p>
-      <p class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.23840024" target="_blank">10.5281/zenodo.23840024</a></p>
-      <p class="desc">Código: <a href="https://github.com/dougheliano-beep/doughelia-core/blob/main/doughelia_tsp.py" target="_blank" style="color:#67e8f9;">doughelia_tsp.py</a></p>
-    </div>
-    <div class="card">
-      <h3>Mochila 0/1</h3>
-      <p class="desc">Selección óptima de objetos con restricción de peso (poda fraccionaria).</p>
-      <p class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.23851552" target="_blank">10.5281/zenodo.23851552</a></p>
-      <p class="desc">Código: <a href="https://github.com/dougheliano-beep/doughelia-core/blob/main/doughelia_knapsack.py" target="_blank" style="color:#67e8f9;">doughelia_knapsack.py</a></p>
     </div>
   </div>
 
@@ -313,14 +283,39 @@
       <span class="tag">Métrica</span>
     </div>
     <div class="card">
-      <h3>GBS — Cálculo Iterativo del Hafniano para N=70</h3>
+      <h3>GBS — Hafniano para N=70</h3>
       <p class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.24252640" target="_blank">10.5281/zenodo.24252640</a></p>
       <span class="tag">Hito</span>
     </div>
     <div class="card">
-      <h3>Escalabilidad Polinomial del MREI en Problemas NP-Duros</h3>
+      <h3>Escalabilidad Polinomial (5 dominios)</h3>
       <p class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.24256152" target="_blank">10.5281/zenodo.24256152</a></p>
       <span class="tag">Paper paraguas</span>
+    </div>
+    <div class="card">
+      <h3>Sinapsis Computacional</h3>
+      <p class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.24406905" target="_blank">10.5281/zenodo.24406905</a></p>
+      <span class="tag">Aprendizaje</span>
+    </div>
+    <div class="card">
+      <h3>Gestión de Memoria Dirigida por IED</h3>
+      <p class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.24447458" target="_blank">10.5281/zenodo.24447458</a></p>
+      <span class="tag">Hardware</span>
+    </div>
+    <div class="card">
+      <h3>Coherencia Estructural — Paper unificador</h3>
+      <p class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.24573589" target="_blank">10.5281/zenodo.24573589</a></p>
+      <span class="tag">Principio</span>
+    </div>
+    <div class="card">
+      <h3>Química Computacional con Hardware Clásico (v2)</h3>
+      <p class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.24662019" target="_blank">10.5281/zenodo.24662019</a></p>
+      <span class="tag">Química</span>
+    </div>
+    <div class="card">
+      <h3>MREI Demostrador (v4)</h3>
+      <p class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.24815122" target="_blank">10.5281/zenodo.24815122</a></p>
+      <span class="tag">Demostraciones</span>
     </div>
   </div>
 
@@ -328,23 +323,33 @@
   <div id="hitos" class="seccion">
     <div class="card">
       <h3>🏆 GBS — Hafniano para N=70</h3>
-      <p class="desc">El MREI calcula el hafniano de GBS para N=70 en 18.57 segundos, donde la fuerza bruta requeriría 3.8×10^32 años. Ventaja: 6.46e29x.</p>
+      <p class="desc">El MREI calcula el hafniano de GBS para N=70 en 18.57 segundos, donde la fuerza bruta requeriría 3.8×10³² años. Ventaja: 6.46×10²⁹x.</p>
       <span class="tag">DOI 24252640</span>
     </div>
     <div class="card">
-      <h3>🏆 Escalabilidad Polinomial — 5 dominios</h3>
-      <p class="desc">El MREI escala en tiempo polinomial en 5 dominios distintos (Damas, ABC, TSP, Mochila, GBS) donde la fuerza bruta escala factorialmente.</p>
-      <span class="tag">DOI 24256152</span>
+      <h3>🏆 Sinapsis Computacional</h3>
+      <p class="desc">100 conceptos nuevos representados sin añadir Doulitas. Crecimiento de memoria: 0.00%. Calidad de recuperación: 100%.</p>
+      <span class="tag">DOI 24406905</span>
     </div>
     <div class="card">
-      <h3>🏆 Índice de Equilibrio Estructural (C)</h3>
-      <p class="desc">Métrica que evalúa el equilibrio entre Memoria, Velocidad y Calidad. Mejora del 87-89% frente a modelos clásicos.</p>
-      <span class="tag">DOI 24179269</span>
+      <h3>🏆 Gestión de Memoria IED</h3>
+      <p class="desc">Modelos de 8 GB en hardware de 4 GB. Reducción del 71% de RAM activa.</p>
+      <span class="tag">DOI 24447458</span>
     </div>
     <div class="card">
-      <h3>🏆 DouSan — Unidad Atómica IED</h3>
-      <p class="desc">Estructura de capacidad fija (~128 bytes) que reduce el footprint de 8 GB a 2 GB en disco.</p>
-      <span class="tag">DOI 23964700</span>
+      <h3>🏆 Química Computacional con Hardware Clásico</h3>
+      <p class="desc">6 moléculas (H₂, LiH, BeH₂, H₂O, CH₄, NH₃) con convergencia a valores FCI/STO-3G. Error < 1e-10 Ha. "No es un método superior. Es un método que consigue los mismos resultados con hardware clásico."</p>
+      <span class="tag">DOI 24662019</span>
+    </div>
+    <div class="card">
+      <h3>🏆 MREI Demostrador (v4)</h3>
+      <p class="desc">8 demostraciones verificadas, descubrimiento automático de propiedades y demostraciones completas, lógica de orden superior, pedagogía (3 niveles).</p>
+      <span class="tag">DOI 24815122</span>
+    </div>
+    <div class="card">
+      <h3>🏆 Tríada de Oro</h3>
+      <p class="desc">Cáncer (p53-R175H, 0.91), Malaria (PfCRT, 0.89), Diabetes T2 (Amilina, 0.86). "Cuando un motor resuelve tres enfermedades con la misma geometría, ya no es un algoritmo: es un campo."</p>
+      <span class="tag">Bioestructura</span>
     </div>
   </div>
 
@@ -358,7 +363,7 @@
     </div>
     <div class="card">
       <h3>📦 Duqueana Core</h3>
-      <p class="desc">Repositorio principal: bioestructura, papers, hitos (GBS, Índice C, Escalabilidad).</p>
+      <p class="desc">Repositorio principal: bioestructura, papers, hitos, demostraciones.</p>
       <p class="desc"><a href="https://github.com/dougheliano-beep/DUQUEANA--CORE-" target="_blank" style="color:#818cf8;">github.com/dougheliano-beep/DUQUEANA--CORE-</a></p>
       <span class="tag">Papers + hitos</span>
     </div>
@@ -378,98 +383,88 @@
 
 <script>
 // ─────────────────────────────────────────────────────────────
-// Corpus público (solo información publicada)
+// Corpus público (sin revelar el MREI)
 // ─────────────────────────────────────────────────────────────
 const CORPUS = [
- {
-  terminos: ['douglas', 'urbina', 'duque', 'autor', 'quién es', 'quien es', 'orcid', 'profesor'],
-  respuesta: 'El Prof. Douglas Helvesio Urbina Duque (ORCID 0009-0005-1230-7549) es el autor del ecosistema Doughelia IED y del Instituto Doughel. Es Lcdo. en Educación, mención Matemática (ULA), y Profesor Honorario por mérito de la Universidad Nacional Experimental de Guayana (UNEG), Venezuela (Resolución N° CU-O-08-481, 11/05/2026). Es el creador del CGFD, el MREI, DouSan, Génesis, el Índice C, y los 4 solvers de Doughelia IED. Sus papers están publicados en Zenodo con 26+ DOIs.',
-  fuente: 'ORCID 0009-0005-1230-7549'
-},
   {
-    terminos: ['mrei', 'motor', 'método', 'metodo', 'resolución', 'resolucion'],
-    respuesta: 'El MREI (Método de Resolución Exacta Iterativo) es el motor determinista de Doughelia IED. Es una caja negra auditable: se valida por su comportamiento (resultados verificables, SAG, SHA-256), no por revelar su lógica interna. Es propiedad intelectual del Instituto Doughel.',
+    terminos: ['mrei', 'motor', 'método', 'metodo'],
+    respuesta: 'El MREI es el motor de resolución estructural del ecosistema. Es una caja negra auditable: se valida por su comportamiento (resultados verificables, SAG, SHA-256), no por revelar su lógica interna. Es propiedad intelectual del Instituto Doughel.',
     fuente: 'DOI 10.5281/zenodo.23682021'
   },
   {
     terminos: ['dousan', 'unidad', 'atómica', 'atomica', 'datos'],
-    respuesta: 'DouSan es la Unidad Atómica IED de Datos (~128 bytes / 1024 bits). Es una estructura de capacidad fija que reduce el footprint de modelos (8 GB → 2 GB en disco para Qwen2.5-14B). Sinergia con el MREI para optimización de RAM y velocidad. Publicado con DOI 10.5281/zenodo.23964700.',
+    respuesta: 'DouSan es la Unidad Atómica de Datos (~128 bytes). Comprime modelos de lenguaje (8 GB → 2 GB en disco) y reduce el consumo de RAM en un 81%. DOI 10.5281/zenodo.23964700.',
     fuente: 'DOI 10.5281/zenodo.23964700'
   },
   {
-    terminos: ['índice c', 'indice c', 'equilibrio', 'métrica', 'metrica', 'eficiencia'],
-    respuesta: 'El Índice de Equilibrio Estructural (C) mide la distancia euclidiana al cuadrado respecto al punto ideal (100,100,100) entre Memoria, Velocidad y Calidad. Datos: modelo clásico en 4 GB colapsa por swap (C > 14,000), mientras el IED opera en ~2.3 GB (C ~ 1,500). Mejora del 87-89%. DOI 10.5281/zenodo.24179269.',
+    terminos: ['índice c', 'indice c', 'equilibrio', 'métrica', 'metrica'],
+    respuesta: 'El Índice de Equilibrio Estructural (C) mide la distancia euclidiana al cuadrado respecto al punto ideal (100,100,100) entre Memoria, Velocidad y Calidad. Mejora del 87-89%. DOI 10.5281/zenodo.24179269.',
     fuente: 'DOI 10.5281/zenodo.24179269'
   },
   {
-    terminos: ['gbs', 'hafniano', 'bosones', 'gaussianos', 'jiuzhang'],
-    respuesta: 'El MREI calcula el hafniano de Muestreo de Bosones Gaussianos (GBS) para N=70 en 18.57 segundos, donde la fuerza bruta requeriría 3.8×10^32 años. Ventaja: 6.46e29x. Es el primer método clásico iterativo que converge a esta escala sin fuerza bruta. Paper: DOI 10.5281/zenodo.24252640. Release: DOI 10.5281/zenodo.24254294.',
+    terminos: ['gbs', 'hafniano', 'bosones', 'gaussianos'],
+    respuesta: 'El MREI calcula el hafniano de GBS para N=70 en 18.57 segundos, donde la fuerza bruta requeriría 3.8×10^32 años. Ventaja: 6.46e29x. DOI 10.5281/zenodo.24252640.',
     fuente: 'DOI 10.5281/zenodo.24252640'
   },
   {
-    terminos: ['escalabilidad', 'polinomial', 'np', 'np-duros', '5 dominios', 'cinco dominios'],
-    respuesta: 'El MREI escala en tiempo polinomial en 5 dominios distintos (Damas, ABC, TSP, Mochila, GBS) donde la fuerza bruta escala factorialmente. Paper paraguas: DOI 10.5281/zenodo.24256152. No se afirma resolver P=NP. Se afirma que, para los problemas probados, el MREI converge en tiempo polinomial donde la fuerza bruta es intratable.',
+    terminos: ['escalabilidad', 'polinomial', 'np', '5 dominios'],
+    respuesta: 'El MREI escala en tiempo polinomial en 5 dominios (Damas, ABC, TSP, Mochila, GBS) donde la fuerza bruta escala factorialmente. DOI 10.5281/zenodo.24256152.',
     fuente: 'DOI 10.5281/zenodo.24256152'
   },
   {
-    terminos: ['solvers', 'solvers', 'damas', 'n-damas', 'reinas', 'nqueens'],
-    respuesta: 'Hay 4 solvers blindados en Doughelia IED: N-Damas (DOI 23828713), Tripla abc (DOI 23838919), TSP (DOI 23840024) y Mochila 0/1 (DOI 23851552). Todos están en GitHub: github.com/dougheliano-beep/doughelia-core. El release v1.3.0 los archiva juntos: DOI 23851552.',
-    fuente: 'DOI 10.5281/zenodo.23851552'
+    terminos: ['sinapsis', 'aprendizaje', 'crecimiento', 'reorganiza'],
+    respuesta: 'La Sinapsis Computacional demuestra que un sistema puede aprender reorganizando relaciones entre un conjunto fijo de unidades, sin añadir nuevas. Crecimiento de memoria: 0.00%. Calidad de recuperación: 100%. DOI 10.5281/zenodo.24406905.',
+    fuente: 'DOI 10.5281/zenodo.24406905'
   },
   {
-    terminos: ['tsp', 'viajero', 'ruta'],
-    respuesta: 'El solver TSP (Problema del Viajero) resuelve la ruta óptima de visita a N ciudades para N≤5. DOI 10.5281/zenodo.23840024. Código en GitHub: doughelia_tsp.py.',
-    fuente: 'DOI 10.5281/zenodo.23840024'
+    terminos: ['gestión de memoria', 'gestion de memoria', 'streaming', 'hardware'],
+    respuesta: 'La Gestión de Memoria Dirigida por IED permite ejecutar modelos de 8 GB en hardware de 4 GB, con reducción del 71% de RAM activa. DOI 10.5281/zenodo.24447458.',
+    fuente: 'DOI 10.5281/zenodo.24447458'
   },
   {
-    terminos: ['mochila', 'knapsack'],
-    respuesta: 'El solver Mochila 0/1 resuelve la selección óptima de objetos con restricción de peso (poda fraccionaria). DOI 10.5281/zenodo.23851552. Código en GitHub: doughelia_knapsack.py.',
-    fuente: 'DOI 10.5281/zenodo.23851552'
+    terminos: ['coherencia', 'estructural', 'principio', 'unificador'],
+    respuesta: 'La Coherencia Estructural es el principio unificador: la coherencia estructural es más poderosa que la fuerza bruta. La reorganización de relaciones permite alcanzar resultados que la acumulación de recursos no puede. DOI 10.5281/zenodo.24573589.',
+    fuente: 'DOI 10.5281/zenodo.24573589'
   },
   {
-    terminos: ['abc', 'tripla', 'conjetura'],
-    respuesta: 'El solver ABC valida estructuralmente triplas coprimas (a + b = c). Identifica triplas extremas (q > 1). DOI 10.5281/zenodo.23838919. Código en GitHub: doughelia_abc.py.',
-    fuente: 'DOI 10.5281/zenodo.23838919'
+    terminos: ['química', 'quimica', 'moléculas', 'moleculas', 'h2', 'lih', 'h2o'],
+    respuesta: 'La Química Computacional con Hardware Clásico calcula la energía del estado fundamental de 6 moléculas (H₂, LiH, BeH₂, H₂O, CH₄, NH₃) con convergencia a valores FCI/STO-3G. Error < 1e-10 Ha. DOI 10.5281/zenodo.24662019.',
+    fuente: 'DOI 10.5281/zenodo.24662019'
+  },
+  {
+    terminos: ['demostrador', 'demostraciones', 'matemáticas', 'matematicas', 'inducción', 'induccion'],
+    respuesta: 'El MREI Demostrador verifica, descubre y enseña demostraciones matemáticas. 8 demostraciones verificadas, cuantificadores de primer y segundo orden, inducción estructural, pedagogía (3 niveles). DOI 10.5281/zenodo.24815122.',
+    fuente: 'DOI 10.5281/zenodo.24815122'
+  },
+  {
+    terminos: ['tríada', 'triada', 'oro', 'p53', 'malaria', 'diabetes', 'amilina'],
+    respuesta: 'La Tríada de Oro: Cáncer (p53-R175H, 0.91), Malaria (PfCRT, 0.89), Diabetes T2 (Amilina, 0.86). "Cuando un motor resuelve tres enfermedades con la misma geometría, ya no es un algoritmo: es un campo."',
+    fuente: 'Bioestructura'
+  },
+  {
+    terminos: ['douglas', 'urbina', 'duque', 'autor', 'quién es', 'quien es', 'orcid'],
+    respuesta: 'El Prof. Douglas Helvesio Urbina Duque (ORCID 0009-0005-1230-7549) es el autor del ecosistema Duqueana Core y Doughelia IED. Es Lcdo. en Educación, mención Matemática (ULA), y Profesor Honorario por mérito de la UNEG (Resolución N° CU-O-08-481).',
+    fuente: 'ORCID 0009-0005-1230-7549'
   },
   {
     terminos: ['papers', 'publicaciones', 'doi', 'dois'],
-    respuesta: 'Papers publicados: Doughelia IED (23682021), DouSan (23964700), Índice C (24179269), GBS (24252640), Escalabilidad Polinomial (24256152). Todos en Zenodo. También hay DOIs del CGFD, Génesis, Manifiestos, etc. El portal tiene 26 DOIs enlazados.',
+    respuesta: 'Papers publicados: Doughelia IED (23682021), DouSan (23964700), Índice C (24179269), GBS (24252640), Escalabilidad (24256152), Sinapsis (24406905), Gestión de Memoria IED (24447458), Coherencia Estructural (24573589), Química Computacional (24662019), MREI Demostrador (24815122).',
     fuente: 'Múltiples DOIs'
   },
   {
-    terminos: ['repositorio', 'github', 'repo', 'código', 'codigo'],
+    terminos: ['repositorio', 'github', 'repo'],
     respuesta: 'Repositorios: Doughelia IED (github.com/dougheliano-beep/doughelia-core) con los 4 solvers; Duqueana Core (github.com/dougheliano-beep/DUQUEANA--CORE-) con papers e hitos. El portal institucional es doughelinst-bygtwdbf.manus.space.',
     fuente: 'GitHub'
   },
   {
-    terminos: ['qué es doughelia', 'que es doughelia', 'doughelia ied', 'arquitectura'],
-    respuesta: 'Doughelia IED (Inteligencia Estructural Duqueana) es la primera arquitectura de IA agéntica de diseño propio registrada desde Venezuela. Su validación es por ejecución reproducible y huella SHA-256, no por afirmación. DOI 10.5281/zenodo.23682021.',
-    fuente: 'DOI 10.5281/zenodo.23682021'
-  },
-  {
-    terminos: ['cgfd', 'campo', 'geométrico', 'fractal', 'quinta fuerza'],
-    respuesta: 'El CGFD (Campo Geométrico Fractal Dougheliano) es la teoría física y geométrica unificada del Instituto Doughel. Constante: λ = 1/√2 ≈ 0.7071. Unificación de las 5 fuerzas mediante la Quinta Fuerza. Indexado #1 en Google. Validado con UNEG y validadores externos.',
-    fuente: 'DOI 10.5281/zenodo.23526206'
-  },
-  {
-    terminos: ['génesis', 'genesis', 'p53', 'célula', 'celula'],
-    respuesta: 'Génesis es la célula virtual determinista para restauración de proteínas (ej. p53). Auditada por Co-Science (RMSD 0.0316 Å). DOI 10.5281/zenodo.23289817.',
-    fuente: 'DOI 10.5281/zenodo.23289817'
-  },
-  {
-    terminos: ['validador', 'validadores', 'uneg', 'co-science', 'co science'],
-    respuesta: 'Validadores externos: Omar Ruiz (UCV), Jorge Polo (LUZ), José Rigoberto Moncada (ULA/UNET), Armancio Bustamante (LUZ). UNEG: Resolución N° CU-O-08-481 (Profesor Honorario por mérito, sin conflicto de intereses). Co-Science: par evaluador externo (RMSD 0.0316 Å).',
-    fuente: 'Resolución UNEG N° CU-O-08-481'
-  },
-  {
     terminos: ['hola', 'buenos días', 'buenas', 'saludo'],
-    respuesta: 'Hola. Soy Doughelia, el asistente del ecosistema Doughelia IED. Puedo responder sobre el MREI, DouSan, el Índice C, GBS, los solvers, los papers, los repositorios, o los validadores. ¿Qué quieres saber?',
-    fuente: 'Doughelia IED'
+    respuesta: 'Hola. Soy el asistente de Duqueana Core. Puedo responder sobre el MREI, DouSan, la Tríada de Oro, Sinapsis, Gestión de Memoria, Química Computacional, Demostraciones Matemáticas, papers, repositorios. ¿Qué quieres saber?',
+    fuente: 'Duqueana Core'
   }
 ];
 
 // ─────────────────────────────────────────────────────────────
-// Lógica del conversador (búsqueda estructural)
+// Lógica del conversador
 // ─────────────────────────────────────────────────────────────
 function buscarRespuesta(consulta) {
   const q = consulta.toLowerCase().trim();
@@ -482,7 +477,7 @@ function buscarRespuesta(consulta) {
     let score = 0;
     for (const termino of item.terminos) {
       if (q.includes(termino.toLowerCase())) {
-        score += termino.length; // términos más largos = más específicos
+        score += termino.length;
       }
     }
     if (score > mejorScore) {
@@ -517,7 +512,7 @@ function enviarMensaje() {
       agregarMensaje(resultado.respuesta, 'bot', resultado.fuente);
     } else {
       agregarMensaje(
-        'No encontré información sobre eso en el corpus público. Puedo responder sobre: MREI, DouSan, Índice C, GBS, Escalabilidad, solvers, papers, repositorios, validadores. ¿Puedes reformular tu pregunta?',
+        'No encontré información sobre eso en el corpus público. Puedo responder sobre: MREI, DouSan, Tríada de Oro, Sinapsis, Gestión de Memoria, Química Computacional, Demostraciones Matemáticas, papers, repositorios. ¿Puedes reformular tu pregunta?',
         'bot',
         'Corpus público'
       );
@@ -543,4 +538,4 @@ function mostrarSeccion(id) {
 </script>
 
 </body>
-  </html>
+</html>
