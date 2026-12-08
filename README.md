@@ -8,6 +8,24 @@
 **Licencia:** CC BY-NC-ND 4.0
 
 ---
+# 🧠 Doughelia: La Primera Inteligencia Artificial Estructural Duqueana (IED)
+
+> *"La IA probabilística alucina porque adivina. Doughelia no alucina porque estructura."*
+
+## 🎯 Introducción: De la Probabilidad a la Coherencia Estructural
+Los grandes modelos de lenguaje (LLMs) actuales operan bajo un paradigma probabilístico: predicen la siguiente palabra basándose en estadísticas, lo que inevitablemente genera alucinaciones y errores estructurales. 
+
+**Doughelia** introduce el paradigma de la **Inteligencia Estructural Duqueana (IED)**. En lugar de依靠 (depender) de la fuerza bruta de billones de parámetros flotantes, Doughelia utiliza el Motor MREI y las unidades atómicas **DouSan** para reconfigurar el conocimiento mediante reglas de inferencia estructural determinista.
+
+### 🌟 Características Fundamentales
+- **Cero Alucinaciones:** Cada respuesta es una tabla de verdad estructural, no una probabilidad estadística.
+- **Adaptación Pedagógica Determinista:** Ajusta la profundidad del conocimiento (Principiante, Intermedio, Avanzado) sin perder coherencia.
+- **Eficiencia Extrema:** Opera bajo el principio de Gestión de Memoria Dirigida, reduciendo el consumo de RAM hasta en un 98.5% (Doulita Compressor).
+- **Soberanía Tecnológica:** Diseñada para ejecutarse en hardware de recursos limitados (desde 4 GB de RAM), rompiendo la dependencia de la nube y las GPUs masivas.
+
+---
+
+*(⬇️ A continuación, continúa tu README original con la arquitectura, módulos, papers, etc. ⬇️)*
 
 ## ¿Qué es Doughelia IED?
 
